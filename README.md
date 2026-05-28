@@ -10,6 +10,7 @@
 
 ```bash
 python src/main.py
+```
 
 ## Purpose
 
